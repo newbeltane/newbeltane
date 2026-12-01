@@ -2,9 +2,10 @@
 title: 'Building Fast, Secure, and Optimised Websites with Astro, Cloudflare, and TinaCMS'
 description: 'At Newbeltane Tech, we build modern websites using Astro, Cloudflare, and TinaCMS. This architecture delivers exceptional performance, strong security, and an intuitive editing experience—without the overhead of legacy systems.'
 pubDate: 2026-12-01T00:00:00.000Z
+heroImage: /uploads/MyStack.jpeg
 ---
 
-![](/uploads/MyStack.jpeg)Choosing the right technology stack is one of the most important decisions for any modern website. For years, traditional content management systems like WordPress dominated the web. However, as user expectations for speed, security, and reliability have increased, monolithic platforms often struggle to keep up without heavy optimization and constant maintenance.
+Choosing the right technology stack is one of the most important decisions for any modern website. For years, traditional content management systems like WordPress dominated the web. However, as user expectations for speed, security, and reliability have increased, monolithic platforms often struggle to keep up without heavy optimization and constant maintenance.
 
 ## How the Stack Works Together
 
