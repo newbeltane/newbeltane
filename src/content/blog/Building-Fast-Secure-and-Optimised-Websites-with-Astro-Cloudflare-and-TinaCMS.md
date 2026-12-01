@@ -1,18 +1,18 @@
 ---
 title: 'Building Fast, Secure, and Optimised Websites with Astro, Cloudflare, and TinaCMS'
 description: 'At Newbeltane Tech, we build modern websites using Astro, Cloudflare, and TinaCMS. This architecture delivers exceptional performance, strong security, and an intuitive editing experience—without the overhead of legacy systems.'
-pubDate: 2026-12-01
+pubDate: 2026-12-01T00:00:00.000Z
 ---
 
-Choosing the right technology stack is one of the most important decisions for any modern website. For years, traditional content management systems like WordPress dominated the web. However, as user expectations for speed, security, and reliability have increased, monolithic platforms often struggle to keep up without heavy optimization and constant maintenance.
+![](/uploads/MyStack.jpeg)Choosing the right technology stack is one of the most important decisions for any modern website. For years, traditional content management systems like WordPress dominated the web. However, as user expectations for speed, security, and reliability have increased, monolithic platforms often struggle to keep up without heavy optimization and constant maintenance.
 
 ## How the Stack Works Together
 
 Each component in this stack has a clear, focused role:
 
-- **Astro (Frontend Framework):** Astro is a modern static site builder designed for content-driven websites. Unlike traditional JavaScript frameworks that send large amounts of code to the browser, Astro renders pages to clean HTML and CSS at build time and ships zero JavaScript by default.
-- **Cloudflare (Hosting & Edge Network):** Instead of relying on a single origin server, Cloudflare Pages deploys your site across a global network of edge locations. Visitors load your pages from the server closest to them, ensuring fast response times worldwide.
-- **TinaCMS (Git-Backed Content Management):** TinaCMS provides a clean, visual editing interface directly on top of your website. When you update text or images, TinaCMS saves those changes directly to your Git repository, triggering an automatic rebuild and deployment on Cloudflare.
+* **Astro (Frontend Framework):** Astro is a modern static site builder designed for content-driven websites. Unlike traditional JavaScript frameworks that send large amounts of code to the browser, Astro renders pages to clean HTML and CSS at build time and ships zero JavaScript by default.
+* **Cloudflare (Hosting & Edge Network):** Instead of relying on a single origin server, Cloudflare Pages deploys your site across a global network of edge locations. Visitors load your pages from the server closest to them, ensuring fast response times worldwide.
+* **TinaCMS (Git-Backed Content Management):** TinaCMS provides a clean, visual editing interface directly on top of your website. When you update text or images, TinaCMS saves those changes directly to your Git repository, triggering an automatic rebuild and deployment on Cloudflare.
 
 ## Key Advantages Over WordPress and Traditional CMS Platforms
 
@@ -34,9 +34,9 @@ Traditional CMS hosting often requires managed servers, paid security suites, ba
 
 With this modern stack:
 
-- **Hosting on Cloudflare Pages** offers generous free tiers and predictable scaling without expensive server maintenance.
-- **Version control is built in** through Git—every content update and code change is tracked, making rollbacks instant and reliable.
-- **No plugin conflicts** mean your site will not break overnight due to an automated third-party update.
+* **Hosting on Cloudflare Pages** offers generous free tiers and predictable scaling without expensive server maintenance.
+* **Version control is built in** through Git—every content update and code change is tracked, making rollbacks instant and reliable.
+* **No plugin conflicts** mean your site will not break overnight due to an automated third-party update.
 
 ### 4. Simple, Visual Content Editing
 
