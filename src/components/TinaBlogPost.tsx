@@ -29,7 +29,7 @@ export default function TinaBlogPost(props: any) {
           <h1 className="post-title" style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '1rem' }} data-tina-field={tinaField(data.post, 'title')}>
             {title}
           </h1>
-          <p className="post-desc" style={{ fontSize: '1.125rem', color: '#444', marginBottom: '1rem' }} data-tina-field={tinaField(data.post, 'description')}>
+          <p className="post-desc text-black dark:text-white" style={{ fontSize: '1.125rem', marginBottom: '1rem' }} data-tina-field={tinaField(data.post, 'description')}>
             {description}
           </p>
           
