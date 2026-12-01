@@ -8,7 +8,7 @@ export default function TinaBlogPost(props: any) {
     data: props.data,
   });
 
-  const { title, description, pubDate, author, body, tags } = data.post;
+  const { title, description, pubDate, author, heroImage, body, tags } = data.post;
   
   const dateObj = new Date(pubDate);
   const formatted = !isNaN(dateObj.getTime())
@@ -34,9 +34,19 @@ export default function TinaBlogPost(props: any) {
           </p>
           
           {tags && tags.length > 0 && (
-            <ul className="tags" style={{ display: 'flex', gap: '0.5rem', listStyle: 'none', padding: 0 }} data-tina-field={tinaField(data.post, 'tags')}>
+            <ul className="tags" style={{ display: 'flex', gap: '0.5rem', listStyle: 'none', padding: 0, marginBottom: '1.5rem' }} data-tina-field={tinaField(data.post, 'tags')}>
               {tags.map((t: string) => <li key={t} style={{ background: '#eee', padding: '0.25rem 0.75rem', borderRadius: '4px', fontSize: '0.875rem' }}>{t}</li>)}
             </ul>
+          )}
+
+          {heroImage && (
+            <div className="post-hero" style={{ marginTop: '1.5rem' }} data-tina-field={tinaField(data.post, 'heroImage')}>
+              <img
+                src={heroImage}
+                alt={title || ''}
+                style={{ width: '100%', height: 'auto', borderRadius: '14px', display: 'block' }}
+              />
+            </div>
           )}
         </header>
         
