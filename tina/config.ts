@@ -27,10 +27,19 @@ export default defineConfig({
         label: "Blog Posts",
         path: "src/content/blog",
         format: "md",
+        defaultItem: () => {
+          return {
+            pubDate: new Date().toISOString(),
+            author: "Steven Dale",
+            tags: [],
+          };
+        },
         fields: [
           { type: "string", name: "title", label: "Title", isTitle: true, required: true },
-          { type: "string", name: "description", label: "Description" },
-          { type: "datetime", name: "pubDate", label: "Publish Date" },
+          { type: "string", name: "description", label: "Description", required: true, ui: { component: "textarea" } },
+          { type: "datetime", name: "pubDate", label: "Publish Date", required: true },
+          { type: "string", name: "author", label: "Author" },
+          { type: "string", name: "tags", label: "Tags", list: true },
           { type: "image", name: "heroImage", label: "Hero Image" },
           { type: "rich-text", name: "body", label: "Body", isBody: true },
         ],
@@ -108,11 +117,11 @@ export default defineConfig({
                 ui: { itemProps: (item) => ({ label: item?.title || "Value" }) },
                 fields: [
                   { type: "string", name: "title", label: "Value Title" },
-                  { type: "string", name: "body", label: "Value Description", ui: { component: "textarea" } }
-                ]
+                  { type: "string", name: "body", label: "Value Description", ui: { component: "textarea" } },
+                ],
               },
               { type: "string", name: "ctaHeadline", label: "CTA Headline" },
-              { type: "string", name: "ctaSubtext", label: "CTA Subtext" }
+              { type: "string", name: "ctaSubtext", label: "CTA Subtext" },
             ],
           },
         ],

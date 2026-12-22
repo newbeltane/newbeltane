@@ -1,6 +1,12 @@
 ---
 title: Latest build in Astro
 description: I built a site for a friend’s CIC
+pubDate: 2026-12-22
+author: Steven Dale
+tags:
+  - Astro
+  - Cloudflare
+  - Web Design
 heroImage: /uploads/IMG_9786.png
 ---
 
