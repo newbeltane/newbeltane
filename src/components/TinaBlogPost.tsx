@@ -9,7 +9,7 @@ export default function TinaBlogPost(props: any) {
   });
 
   const { title, description, pubDate, author, heroImage, body, tags } = data.post;
-  
+
   const dateObj = new Date(pubDate);
   const formatted = !isNaN(dateObj.getTime())
     ? dateObj.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
@@ -32,10 +32,22 @@ export default function TinaBlogPost(props: any) {
           <p className="post-desc text-black dark:text-white" style={{ fontSize: '1.125rem', marginBottom: '1rem' }} data-tina-field={tinaField(data.post, 'description')}>
             {description}
           </p>
-          
+
           {tags && tags.length > 0 && (
-            <ul className="tags" style={{ display: 'flex', gap: '0.5rem', listStyle: 'none', padding: 0, marginBottom: '1.5rem' }} data-tina-field={tinaField(data.post, 'tags')}>
-              {tags.map((t: string) => <li key={t} style={{ background: '#eee', padding: '0.25rem 0.75rem', borderRadius: '4px', fontSize: '0.875rem' }}>{t}</li>)}
+            <ul
+              className="tags"
+              style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', listStyle: 'none', padding: 0, marginBottom: '1.5rem' }}
+              data-tina-field={tinaField(data.post, 'tags')}
+            >
+              {tags.map((t: string) => (
+                <li
+                  key={t}
+                  className="bg-slate-200 text-slate-900 border border-slate-300 dark:bg-slate-800 dark:text-slate-100 dark:border-slate-700"
+                  style={{ padding: '0.25rem 0.75rem', borderRadius: '4px', fontSize: '0.875rem', fontWeight: 500 }}
+                >
+                  {t}
+                </li>
+              ))}
             </ul>
           )}
 
@@ -49,7 +61,7 @@ export default function TinaBlogPost(props: any) {
             </div>
           )}
         </header>
-        
+
         <div className="prose max-w-none" data-tina-field={tinaField(data.post, 'body')}>
           <TinaMarkdown content={body} />
         </div>
