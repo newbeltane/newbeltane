@@ -1,13 +1,13 @@
 ---
 title: Latest build in Astro
-description: I built a site for a friend’s CIC
-pubDate: 2026-12-22
+description: I built a site for a friend’s Community Interest Company (CIC) in Astro and hosted it for free on Cloudflare.
+pubDate: 2026-12-22T00:00:00.000Z
 author: Steven Dale
 tags:
   - Astro
   - Cloudflare
   - Web Design
-heroImage: /uploads/IMG_9786.png
+heroImage: /uploads/Screenshot-2026-12-23-at-13.59.32.png
 ---
 
 Ryan is both a veteran and a therapist. He recently set up a Community Interest Company (CIC) to provide therapy services to veterans and others.
